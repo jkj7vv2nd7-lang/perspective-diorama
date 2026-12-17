@@ -1,0 +1,12 @@
+{
+  "name": "perspective-diorama",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PERSPECTIVE DIORAMA — 木の上の鍵パズル (3D anamorphic desk puzzle)",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --format=esm --platform=browser --target=es2020 --minify --external:three --external:three/addons/* --outfile=dist/bundle.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
